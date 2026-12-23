@@ -1,8 +1,8 @@
-# Dutch audiobooks for children, free to share
+# Audiobooks and music for children, free to share
 
-Two old Dutch children's books, each read aloud by a volunteer of [LibriVox](https://librivox.org/). Both the books and the recordings are in the public domain. We packaged them for [sudosprout](https://github.com/sudosprout), and anyone may use them.
+Two old Dutch children's books, each read aloud by a volunteer of [LibriVox](https://librivox.org/). Both the books and the recordings are in the public domain. Also two albums of [classical music](#classical-music) from [Musopen](https://musopen.org/). We packaged them for [sudosprout](https://github.com/sudosprout), and anyone may use them.
 
-**Download:** the MP3 files are under [Releases](../../releases/latest).
+**Download:** the audiobooks are in release [`v1`](../../releases/tag/v1) and the music is in [`music-v1`](../../releases/tag/music-v1).
 
 *Twee oude Nederlandse kinderboeken, voorgelezen door vrijwilligers van LibriVox. Vrij te gebruiken en te delen.*
 
@@ -47,7 +47,27 @@ Small everyday stories about two neighbours, a cat and a garden. From about 4 ye
 | `ot-en-sien-09.mp3` | Ot en Sien 9 | 11 | 15:46 | 7595930 | `8a4f171995ea237628f8fdc86aec40777630d283b956bc3368f71b9aabd1fdbd` |
 | `ot-en-sien-10.mp3` | Ot en Sien 10 | 12 | 17:20 | 8352702 | `22ba3ac4702f7d5fb29d6ca5d6e867ab0f210a7766bb7359e1207862b920ec40` |
 
-## What we changed
+## Classical music
+
+Two albums of seven pieces each, with titles in Dutch, French and English. The recordings come from [Musopen's collection of 2012](https://archive.org/details/MusopenCollectionAsFlac), marked as public domain.
+
+- **The orchestra tells a story**, 40 minutes, played by the Czech National Symphony Orchestra. Grieg: Morning Mood, Anitra's Dance, In the Hall of the Mountain King. Mozart: overtures of The Marriage of Figaro and The Magic Flute, Symphony 40 (first part). Smetana: The Moldau. Some pieces are loud.
+- **Quiet music**, 44 minutes. Bach: Aria and Variation 13 of the Goldberg Variations. Schubert: Andante of the Sonata D 664. Haydn: Adagio of The Lark. Dvořák: Lento of the American quartet. Borodin: Nocturne. Suk: Meditation. Played by Shelley Katz (Bach), Paul Pitman (Schubert) and the Musopen String Quartet. The Borodin file names the Czech National Symphony Orchestra instead.
+
+An `.album` file is made for sudosprout: it holds the songs, their titles and a cover in one file. For the music alone, use the collection linked above.
+
+| File | Title | Bytes | SHA-256 |
+| --- | --- | --- | --- |
+| `orkest-nl.album` | Het orkest vertelt | 48563429 | `8b4933965266e457ca3b6772683d74a048310e7e64b9bdfa7e2c02c01f24c379` |
+| `orkest-fr.album` | L’orchestre raconte | 48563444 | `ef0d039660266e1a2c1cbad6dffd422d5580e9260beaeb1f06ecfdf769b9b201` |
+| `orkest-en.album` | The orchestra tells a story | 48563445 | `5a8913095ce66199f06dd943ee1e01d55a492acbf6007168eb3f82d2c5c58239` |
+| `rustig-nl.album` | Rustige muziek | 48735564 | `c9a9d07f624ee5fd04947a1a65c622d898190aa4e37df7ea309c948350652c82` |
+| `rustig-fr.album` | Musique douce | 48735566 | `4fa9cada83d4e3b94293297a65a69a832882727e637391db2e6be6f2b09693a2` |
+| `rustig-en.album` | Quiet music | 48735559 | `bd0f7e2da079a05b531bc81eddd1bba8e836b0d61fce7b3ff7f682e419f8328e` |
+
+We changed the volume of each piece once, cut a few seconds of silence before three of them, and made MP3s of the lossless files. The covers are our own.
+
+## What we changed in the audiobooks
 
 - Cut the spoken LibriVox notice and part title at the start, and the closing notice at the end. The stories themselves are uncut.
 - Brought the sound to about the same level, in mono at 64 kbit/s.
@@ -55,6 +75,6 @@ Small everyday stories about two neighbours, a cat and a garden. From about 4 ye
 
 ## Rights
 
-The books are in the public domain in the European Union: all three writers died more than 70 years ago. LibriVox readers give their recordings to the public domain. Our changes are free too, under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). You need no permission and owe no credit, but do name the readers if you can.
+The books and the music are in the public domain in the European Union: all writers and composers died more than 70 years ago. Musopen released its recordings to the public domain. LibriVox readers give their recordings to the public domain. Our changes are free too, under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). You need no permission and owe no credit, but do name the readers if you can.
 
-This is not a LibriVox project, and LibriVox has not endorsed it.
+This is not a LibriVox or Musopen project, and neither has endorsed it.
